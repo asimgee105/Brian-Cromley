@@ -965,6 +965,9 @@ details.faq-item .faq-body { padding: 0 20px 18px; color: #cfc9bf; font-size: 0.
   .empire-spacer { display: none; }
   .flow-4, .grid-3, .grid-4, .pillar-grid-4 { grid-template-columns: repeat(2, 1fr); }
   .flow-step::after { display: none; }
+  .qr-card { padding: 24px 20px; gap: 24px; text-align: center; }
+  .qr-card .btn-row { justify-content: center; flex-wrap: wrap; }
+  .qr-white-box { width: 200px; height: 200px; }
 }
 @media (max-width: 680px) {
   .wrap { width: min(var(--container), 100% - 32px); }
