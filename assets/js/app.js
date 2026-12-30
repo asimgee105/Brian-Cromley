@@ -93,7 +93,7 @@
         if (mBody) {
           let mediaHtml = '';
           if (hasVid) {
-            mediaHtml = `<video controls playsinline preload="metadata"${img ? ` poster="${img}"` : ''} style="width:100%;max-height:58vh;border-radius:10px;margin-bottom:14px;background:#07080b;"><source src="${vid}" type="video/mp4"></video>`;
+            mediaHtml = `<video autoplay muted playsinline controls preload="auto"${img ? ` poster="${img}"` : ''} style="width:100%;max-height:58vh;border-radius:10px;margin-bottom:14px;background:#07080b;"><source src="${vid}" type="video/mp4"></video>`;
           } else if (img) {
             mediaHtml = `<img src="${img}" alt="${(tr.dataset.guideTitle || '').replace(/"/g, '&quot;')}" style="width:100%;max-height:58vh;object-fit:contain;border-radius:10px;margin-bottom:14px;">`;
           }
